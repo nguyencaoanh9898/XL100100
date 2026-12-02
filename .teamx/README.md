@@ -15,10 +15,11 @@ Mọi trao đổi giữa điều phối và Team X đi qua thư mục này, và 
 ## Lệnh giao việc chuyên môn (ORDER) — quy tắc từ 2026-12-02
 Phiên điều hành XH100100 (điều phối chính) giao việc chuyên môn bằng tệp `.md` đặt trong thư mục con `orders/` của thư mục này.
 
-**Tên tệp:** `ORDER_<năm>_<tháng>_<ngày>_<giờ>_<phút>_<giây>_<múi giờ>_<thứ tự lệnh>_<tên lệnh>.md`
+**Tên tệp:** `ORDER_<năm>_<tháng>_<ngày>_<giờ>_<phút>_<giây>_<múi giờ>_<thứ tự lệnh>_<dự án nhận lệnh>_<tên lệnh>.md`
 - Thời gian theo giờ máy tại thời điểm ban hành, 2 chữ số (trừ năm 4 chữ số). Múi giờ viết `GMT+7`.
 - `<thứ tự lệnh>` là số tăng dần 3 chữ số trong cùng thư mục `orders/`, không tái sử dụng.
+- `<dự án nhận lệnh>` là tên dự án mà lệnh dành cho, đúng tên thư mục (ví dụ `EXH100100`, `XJ100100`); phải trùng trường `project`/`to` trong phần đầu tệp.
 - `<tên lệnh>` là slug ngắn không dấu, nối bằng dấu gạch ngang.
-- Ví dụ: `ORDER_2026_12_02_12_06_40_GMT+7_001_scaffold-workspace.md`
+- Ví dụ: `ORDER_2026_12_02_12_06_40_GMT+7_001_XL100100_scaffold-workspace.md`
 
 **Xử lý:** thực hiện theo thứ tự tên tệp (cũ trước). Không sửa tệp ORDER đã ban hành; muốn đổi thì ban hành ORDER mới có `supersedes`. Báo cáo kết quả theo nơi quy định ở phần đầu tệp này.
