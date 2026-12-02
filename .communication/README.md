@@ -31,3 +31,6 @@ Thân thư: **Mục tiêu · Phạm vi (file/crate được phép đụng) · Ti
 - `DOCS/` chỉ đọc (Điều 3). Mã nguồn nằm ngoài `DOCS/`.
 - Thư mục này **được commit và push lên GitHub** để Agent ở máy khác đồng bộ qua `git pull`/`git push`. Vì vậy tuyệt đối không ghi bí mật vào đây.
 - Mâu thuẫn giữa các tầng do điều phối quyết; vấn đề vượt thẩm quyền chuyển lên Nguyễn Tổng.
+
+## Cổng Team X (chỉ repo X*)
+Giao tiếp với Team X nằm ở `.communication/.teamx/` — `inbox/` (cổng nhận) và `outbox/` (cổng gửi). Xem `.teamx/README.md`.
