@@ -1,0 +1,9 @@
+# Không đưa lên GitHub
+DOCS/
+.env
+*.log
+
+# Build / dependencies
+node_modules/
+dist/
+coverage/
