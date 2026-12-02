@@ -11,3 +11,14 @@ Mọi trao đổi giữa điều phối và Team X đi qua thư mục này, và 
 - Front matter: `id, from, to, project, date, status, refs`.
 - Commit/push cùng nhánh `dev` của `XL100100` (repo chính thức). **Không ghi bí mật** (khóa, mật khẩu, token).
 - Không chuyển tiếp nguyên văn nội dung `.teamx` sang `EX*` (nơi `erddbke` đọc được); chỉ trích phần kỹ thuật cần thiết theo DEC-002.
+
+## Lệnh giao việc chuyên môn (ORDER) — quy tắc từ 2026-12-02
+Phiên điều hành XH100100 (điều phối chính) giao việc chuyên môn bằng tệp `.md` đặt trong thư mục con `orders/` của thư mục này.
+
+**Tên tệp:** `ORDER_<năm>_<tháng>_<ngày>_<giờ>_<phút>_<giây>_<múi giờ>_<thứ tự lệnh>_<tên lệnh>.md`
+- Thời gian theo giờ máy tại thời điểm ban hành, 2 chữ số (trừ năm 4 chữ số). Múi giờ viết `GMT+7`.
+- `<thứ tự lệnh>` là số tăng dần 3 chữ số trong cùng thư mục `orders/`, không tái sử dụng.
+- `<tên lệnh>` là slug ngắn không dấu, nối bằng dấu gạch ngang.
+- Ví dụ: `ORDER_2026_12_02_12_06_40_GMT+7_001_scaffold-workspace.md`
+
+**Xử lý:** thực hiện theo thứ tự tên tệp (cũ trước). Không sửa tệp ORDER đã ban hành; muốn đổi thì ban hành ORDER mới có `supersedes`. Báo cáo kết quả theo nơi quy định ở phần đầu tệp này.
