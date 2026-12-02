@@ -18,7 +18,7 @@ Phiên điều hành XH100100 (điều phối chính) giao việc chuyên môn b
 **Tên tệp:** `ORDER_<năm>_<tháng>_<ngày>_<giờ>_<phút>_<giây>_<múi giờ>_<thứ tự lệnh>_<dự án nhận lệnh>_<tên lệnh>.md`
 - Thời gian theo giờ máy tại thời điểm ban hành, 2 chữ số (trừ năm 4 chữ số). Múi giờ viết `GMT+7`.
 - `<thứ tự lệnh>` là số tăng dần 3 chữ số trong cùng thư mục `orders/`, không tái sử dụng.
-- `<dự án nhận lệnh>` là tên dự án mà lệnh dành cho, đúng tên thư mục (ví dụ `EXH100100`, `XJ100100`); phải trùng trường `project`/`to` trong phần đầu tệp.
+- `<dự án nhận lệnh>` là tên dự án mà lệnh dành cho, đúng tên thư mục (ví dụ `EXH100100`, `XJ100100`); phải trùng tên phiên nhận lệnh ghi ở trường `to` trong phần đầu tệp.
 - `<tên lệnh>` là slug ngắn không dấu, nối bằng dấu gạch ngang.
 - Ví dụ: `ORDER_2026_12_02_12_06_40_GMT+7_001_XL100100_scaffold-workspace.md`
 
