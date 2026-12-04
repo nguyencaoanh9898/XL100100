@@ -19,3 +19,5 @@ Nguồn: `20261202/QC-CIO-INFRA007/001`, Phụ lục A.3.
 | Nhật ký quét logistics | `logistics_scan_log` | `logistics_scan_logs` |
 | Chi nhánh / Tenant | `branch_id` / `tenant_id` | newtype `BranchId`, `TenantId` |
 
+## Định hướng hệ thống
+Sẽ có microservice quản trị rủi ro, phát hiện gian lận và thiệt hại theo quy trình tự động (chưa làm). Chi tiết: repo `XH100100`, `docs/specifications/ROADMAP_RISK_FRAUD_SERVICE.md`.
