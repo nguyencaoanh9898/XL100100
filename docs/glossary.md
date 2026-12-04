@@ -21,3 +21,8 @@ Nguồn: `20261202/QC-CIO-INFRA007/001`, Phụ lục A.3.
 
 ## Định hướng hệ thống
 Sẽ có microservice quản trị rủi ro, phát hiện gian lận và thiệt hại theo quy trình tự động (chưa làm). Chi tiết: repo `XH100100`, `docs/specifications/ROADMAP_RISK_FRAUD_SERVICE.md`.
+
+## Thuật ngữ quản trị
+| Thuật ngữ nghiệp vụ | Định danh | Ghi chú |
+| :--- | :--- | :--- |
+| Quản thủ Hạ tầng | `infra_custodian` / `InfraCustodian` (`INFRA_CUSTODIAN`) | Trông giữ máy chủ và CSDL; không phải cấp quản trị trong ứng dụng |
